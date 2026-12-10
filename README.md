@@ -1,11 +1,10 @@
 # Lucas Barnes
+AI builder with decade-plus insurance experience, currently building Clara, insurance for the frontier. I write and build in public about AI agents and AI risk.
 
-AI builder with 10+ years in insurance. Building **Clara** — Insurance for the frontier
 
-- 🌐 [lucasbarnes.cc](https://lucasbarnes.cc)
-- 🛡️ [Clara](https://clarainsure.com) — insurance for the agent era
-- 📄 [RISK.md](https://github.com/lucasbarnes96/risk-md) — open spec for a portable, company-controlled risk record
-- 📺 [YouTube: Lucas Barnes | AI](https://youtube.com/@lucasbarnes)
-- ✖️ [@BarnesLucas_](https://x.com/BarnesLucas_)
-
-Side projects: [True Inflation Canada](https://trueinflation.ca) · [Tummy Scanner](https://tummyscanner.app)
+- [Clara](https://clarainsure.com) — Insurance for the frontier.
+- [True Inflation Canada](https://trueinflation.ca) - Can AI forecast Canada's CPI better than the experts?
+- [Tummy Scanner](https://tummyscanner.app) - Turn picky eaters into food explorers.
+- 📺 [YouTube](https://youtube.com/@lucasbarnes)
+- ✖️ [X/Twitter](https://x.com/BarnesLucas_)
+- 🌐 [Website](https://lucasbarnes.cc)
