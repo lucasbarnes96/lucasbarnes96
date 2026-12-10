@@ -8,4 +8,4 @@ AI builder with 10+ years in insurance. Building **Clara** — insurance for the
 - 📺 [YouTube: Lucas Barnes | AI](https://youtube.com/@lucasbarnes)
 - ✖️ [@BarnesLucas_](https://x.com/BarnesLucas_)
 
-Side projects: [True Inflation Canada](https://trueinflation.ca) · [Gift Proof](https://giftproofapp.com) · [Tummy Scanner](https://tummyscanner.app)
+Side projects: [True Inflation Canada](https://trueinflation.ca) · [Tummy Scanner](https://tummyscanner.app)
