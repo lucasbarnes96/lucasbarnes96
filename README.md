@@ -1,6 +1,6 @@
 # Lucas Barnes
 
-AI builder with 10+ years in insurance. Building **Clara** — insurance for the agent era: commercial insurance for companies putting AI to work.
+AI builder with 10+ years in insurance. Building **Clara** — Insurance for the frontier
 
 - 🌐 [lucasbarnes.cc](https://lucasbarnes.cc)
 - 🛡️ [Clara](https://clarainsure.com) — insurance for the agent era
